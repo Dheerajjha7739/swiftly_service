@@ -1,0 +1,8 @@
+{
+  "@@locale": "en",
+  "welcomeMessage": "Welcome Home",
+  "selectYourLanguage": "Select Your Language",
+  "settings": "Settings",
+  "serviceTypeLabel": "Service Type: {serviceType}",
+  "statusLabel": "Status: {status}"
+}

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "385053660054",
+    "project_id": "swiftly-app-2757f",
+    "storage_bucket": "swiftly-app-2757f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385053660054:android:0f322cb6379c57c0f5c3b7",
+        "android_client_info": {
+          "package_name": "com.dheeraj.swiftly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf642Jdrtg4up7oNMmpip89JnHS9yQuls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385053660054:android:424456ea8e20f2adf5c3b7",
+        "android_client_info": {
+          "package_name": "com.example.swiftly_service"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf642Jdrtg4up7oNMmpip89JnHS9yQuls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
